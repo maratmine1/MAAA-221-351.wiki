@@ -12,3 +12,5 @@
 4. [Барамыгин Марат Николаевич](https://github.com/maratmine1)
 # UseCase диаграмма
 ![](https://github.com/maratmine1/image/blob/main/Untitled%20(1).png)
+# Диаграмма классов 
+![](https://github.com/maratmine1/image/blob/main/image.psd.png)
