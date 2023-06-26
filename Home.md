@@ -12,5 +12,7 @@
 4. [Барамыгин Марат Николаевич](https://github.com/maratmine1)
 # UseCase диаграмма
 ![](https://github.com/maratmine1/image/blob/main/Frame%201%2C0.png)
-# Диаграмма классов 
+# Диаграмма классов сервера
 ![](https://github.com/maratmine1/image/blob/main/image.psd.png)
+# Диаграмма классов клиента
+![](https://github.com/maratmine1/image/blob/main/244923130-3a1c82da-bf38-4791-ae95-4b11da74ec47.jpg)
