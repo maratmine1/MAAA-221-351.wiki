@@ -9,7 +9,7 @@
 1. [Маильян Арсен Маилович](https://github.com/07Arsen12)
 2. [Щебелев Андрей Дмитриевич](https://github.com/TerrificRedd14)
 3. [Беличенко Алексей Александрович](https://github.com/B31KA)
-4. [Барамыгин Марат Николаевич](https://github.com/maratmine1)
+4. [Барамыгин Марат Николаевич тим лидер](https://github.com/maratmine1)
 # UseCase диаграмма
 ![](https://github.com/maratmine1/image/blob/main/Frame%201%2C0.png)
 # Диаграмма классов сервера
