@@ -13,7 +13,7 @@
 # UseCase диаграмма
 ![](https://github.com/maratmine1/image/blob/main/Frame%201%2C0.png)
 # Диаграмма классов сервера
-![](https://github.com/maratmine1/image/blob/main/Diagramclass.jpg)
+![](https://github.com/maratmine1/image/blob/main/Diagramclass%20(1).png)
 # Диаграмма классов клиента
 ![](https://github.com/maratmine1/image/blob/main/classClient.png)
 # Спецификация требований
