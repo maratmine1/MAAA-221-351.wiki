@@ -16,3 +16,4 @@
 ![](https://github.com/maratmine1/image/blob/main/Diagramclass.jpg)
 # Диаграмма классов клиента
 ![](https://github.com/maratmine1/image/blob/main/classClient.png)
+[Спецификация требований.xlsx](https://github.com/maratmine1/MAAA-221-351/files/11891340/default.xlsx)
